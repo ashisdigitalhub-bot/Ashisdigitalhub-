@@ -1,0 +1,45 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.description {
+  font-size: 1.2em;
+  color: #888;
+  margin-bottom: 2rem;
+}
+
+.card {
+  padding: 2em;
+  background: #1a1a1a;
+  border-radius: 8px;
+  margin-top: 2rem;
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #646cff;
+}
+
+.card p {
+  text-align: left;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  .card {
+    background: #f9f9f9;
+  }
+
+  .card p {
+    color: #333;
+  }
+}
